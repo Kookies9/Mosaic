@@ -3,11 +3,120 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parcel Vanilla App</title>
+    <meta name="description" content="Mosaic — beautiful, responsive landing page template built with vanilla HTML & CSS.">
+    <title>Mosaic — Landing Page</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.typekit.net/kle5ycb.css">
   </head>
   <body>
-    <h1>Parcel Vanilla App</h1>
-    <p>Edit <code>src/index.html</code> to get started!</p>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Design beautiful experiences, faster.</h1>
+            <p class="lead">Mosaic helps teams create stunning landing pages and microsites with a simple, maintainable CSS system.</p>
+            <p class="hero-ctas">
+              <a class="btn btn-primary" href="./auth.html">Get started — it's free</a>
+              <a class="btn btn-outline" href="#features">See features</a>
+            </p>
+          </div>
+          <div class="hero-media" aria-hidden="true">
+
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="container">
+          <h2 class="section-title">Everything you need to ship</h2>
+          <p class="section-sub">Components, layouts and utilities that work together to make development pleasant.</p>
+
+          <div class="feature-grid">
+            <article class="feature">
+              <h3>Fast to start</h3>
+              <p>Opinionated defaults and small CSS footprint — start a new page in minutes.</p>
+            </article>
+            <article class="feature">
+              <h3>Responsive by default</h3>
+              <p>Flexible grid and utilities that adapt to any screen size without extra work.</p>
+            </article>
+            <article class="feature">
+              <h3>Accessible</h3>
+              <p>Built with semantic HTML and focus states so everyone can use your site.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing">
+        <div class="container">
+          <h2 class="section-title">Pricing</h2>
+          <div class="pricing-grid">
+            <div class="card">
+              <h3>Free</h3>
+              <p class="price">$0<span>/mo</span></p>
+              <ul>
+                <li>Single project</li>
+                <li>Basic components</li>
+                <li>Email support</li>
+              </ul>
+              <a class="btn btn-primary" href="./auth.html">Choose</a>
+            </div>
+            <!--<div class="card recommended">
+              <h3>Pro</h3>
+              <p class="price">$12<span>/mo</span></p>
+              <ul>
+                <li>Unlimited projects</li>
+                <li>Advanced components</li>
+                <li>Priority support</li>
+              </ul>
+              <a class="btn btn-primary" href="#signup">Choose</a>
+            </div>
+            <div class="card">
+              <h3>Enterprise</h3>
+              <p class="price">Contact</p>
+              <ul>
+                <li>On-prem options</li>
+                <li>Dedicated support</li>
+                <li>Custom contracts</li>
+              </ul>
+              <a class="btn btn-outline" href="#contact">Contact us</a>
+            </div>-->
+          </div>
+
+            <p class="section-sub">All prices are in CAD</p>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div class="container contact-inner">
+          <div>
+            <h2>Stay in the loop</h2>
+            <p>Join our newsletter for product updates and tips.</p>
+          </div>
+          <form id="signup" class="signup-form" action="#" onsubmit="return false;">
+            <input type="email" placeholder="Email address" aria-label="Email address" required>
+            <button class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Mosaic — Built with care.</p>
+        <nav class="footer-nav">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      // small JS for dynamic year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script type="module" src="./firebase/main.js"></script>
   </body>
 </html>

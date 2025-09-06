@@ -2,12 +2,14 @@
   "name": "parcel-vanilla-starter",
   "private": true,
   "version": "0.0.0",
-  "source": "src/index.html",
+  "source": "src/*.html",
   "scripts": {
     "start": "parcel",
-    "build": "parcel build"
+    "build": "parcel build --no-scope-hoist"
   },
-  "dependencies": {},
+  "dependencies": {
+    "firebase": "^12.2.1"
+  },
   "devDependencies": {
     "parcel": "^2.14.0"
   }

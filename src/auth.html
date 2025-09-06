@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Authenticate - Mosaic</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="auth.css">
+    <link rel="stylesheet" href="https://use.typekit.net/kle5ycb.css">
+</head>
+<body>
+  <main class="auth-box">
+    <section class="auth-card" aria-labelledby="authTitle">
+      <h1 id="authTitle" class="auth-title">Welcome</h1>
+      <p class="auth-sub">Sign in or create your account</p>
+
+      <div class="tabs" role="tablist" aria-label="Authentication tabs">
+        <button id="tab-signin" class="tab active" role="tab" aria-selected="true" aria-controls="panel-signin">Sign in</button>
+        <button id="tab-signup" class="tab" role="tab" aria-selected="false" aria-controls="panel-signup">Create account</button>
+      </div>
+
+      <div id="messages" role="status" aria-live="polite"></div>
+
+      <section id="panel-signin" class="panel" role="tabpanel" aria-labelledby="tab-signin">
+        <form id="form-signin" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="signin-email">Email</label>
+            <input id="signin-email" class="text-field" type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="signin-password">Password</label>
+            <input id="signin-password" class="text-field" type="password" name="password" placeholder="••••••••" required autocomplete="current-password" minlength="6" />
+          </div>
+          <button class="btn btn-primary w-full" type="submit">Sign in</button>
+        </form>
+      </section>
+
+      <section id="panel-signup" class="panel hidden" role="tabpanel" aria-labelledby="tab-signup">
+        <form id="form-signup" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="signup-email">Email</label>
+            <input id="signup-email" class="text-field" type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="signup-password">Password</label>
+            <input id="signup-password" class="text-field" type="password" name="password" placeholder="Create a password" required autocomplete="new-password" minlength="6" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="signup-password2">Confirm password</label>
+            <input id="signup-password2" class="text-field" type="password" name="password2" placeholder="Confirm password" required autocomplete="new-password" minlength="6" />
+          </div>
+          <button class="btn btn-primary w-full" type="submit">Create account</button>
+        </form>
+      </section>
+
+      <div class="separator" role="separator" aria-label="or">or</div>
+
+      <button id="btn-google" class="btn btn-outline w-full" type="button">
+        <svg class="icon accent-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" aria-hidden="true" focusable="false">
+          <path d="M564 325.8C564 467.3 467.1 568 324 568C186.8 568 76 457.2 76 320C76 182.8 186.8 72 324 72C390.8 72 447 96.5 490.3 136.9L422.8 201.8C334.5 116.6 170.3 180.6 170.3 320C170.3 406.5 239.4 476.6 324 476.6C422.2 476.6 459 406.2 464.8 369.7L324 369.7L324 284.4L560.1 284.4C562.4 297.1 564 309.3 564 325.8z" />
+        </svg>
+        Continue with Google
+      </button>
+
+      <p class="fine-print">By continuing you agree to our <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</p>
+    </section>
+  </main>
+
+  <script type="module" src="./auth.js"></script>
+</body>
+</html>
